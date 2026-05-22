@@ -1,0 +1,8 @@
+# Full Example: https://github.com/geekan/MetaGPT/blob/main/config/config2.example.yaml
+# Reflected Code: https://github.com/geekan/MetaGPT/blob/main/metagpt/config2.py
+# Config Docs: https://docs.deepwisdom.ai/main/en/guide/get_started/configuration.html
+llm:
+  api_type: "zhipuai"  # or azure / ollama / groq etc.
+  model: "glm-3-turbo"  # or gpt-3.5-turbo
+  base_url: "https://open.bigmodel.cn"  # or forward url / other llm url
+  api_key: "3f6a8a7992f25191dd7b6205137369c0.xfoKwdrGcnarlIpk"
